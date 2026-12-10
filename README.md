@@ -10,7 +10,7 @@ Languages: Python, JavaScript, TypeScript, C/C++, Java, HTML/CSS, SQL
 
 Web: React, Tailwind, Vite, Next.js, FastAPI, REST APIs, Firebase, MySQL
 
-ML: YOLOv8, scikit-learn, PyTorch, Gemini API, NVIDIA Nemotron, 
+ML: YOLOv8, scikit-learn, PyTorch, Gemini API, NVIDIA Nemotron, NumPy, Pandas
 
 Cloud: AWS (ECS, ALB, Lambda), GCP (Cloud Run, Compute Engine)
 
